@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    xmlns:map="http://schemas.android.com/apk/res-auto"
+
+    tools:context=".MainActivity"
+    android:background="@drawable/back_color">
+
+    <TextView     android:id="@+id/tvBienvenido"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+
+        android:text="Bienvenido"
+        android:textSize="30sp"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        />
+
+    <ImageView
+        android:id="@+id/IvLogoUrbus"
+
+        android:layout_width="111dp"
+        android:layout_height="82dp"
+        android:layout_alignLeft="@id/tvBienvenido"
+
+        android:layout_marginLeft="-141dp"
+
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo" />
+
+    <fragment   android:id="@+id/map"
+
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="310dp"
+        android:layout_height="250dp"
+
+        android:layout_below="@+id/IvLogoUrbus"
+
+        android:layout_centerHorizontal="true"
+        map:uiRotateGestures="true"
+        map:uiZoomControls="true" />
+
+    <ImageButton    android:id="@+id/BtBotonMapa"
+
+        android:layout_width="53dp"
+        android:layout_height="45dp"
+
+        android:layout_below="@+id/map"
+
+        android:layout_alignParentEnd="true"
+        android:backgroundTint="@color/material_dynamic_neutral0"
+        android:scaleType="fitCenter"
+        android:src="@drawable/agrandar"
+        />
+
+    <Button    android:id="@+id/BtConfiguracion"
+
+        android:layout_width="53dp"
+        android:layout_height="45dp"
+
+        android:layout_below="@+id/map"
+
+        />
+
+    <FrameLayout
+        android:id="@+id/CombisCatalogo"
+
+        android:layout_width="386dp"
+        android:layout_height="263dp"
+        android:layout_below="@+id/BtBotonMapa"
+        android:layout_marginHorizontal="15dp"
+
+        android:layout_marginVertical="10dp"
+        android:background="@drawable/second_background_color"
+        tools:context=".TrackingFragments"
+        >
+
+    </FrameLayout>
+
+</RelativeLayout>
